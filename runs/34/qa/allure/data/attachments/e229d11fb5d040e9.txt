@@ -1,0 +1,76 @@
+Base URL: https://gorest.co.in
+End Point: /public/v2/users
+Final URL: https://gorest.co.in/public/v2/users
+[
+  {
+    id: 8724747,
+    name: 'Krishna Naidu',
+    email: 'krishna_naidu_36382@bhat.example',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8724746,
+    name: 'Arjun Mehta',
+    email: 'arjun_mehta_87207@rao.example',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8724745,
+    name: 'Aarav Nair',
+    email: 'aarav_nair_49729@joshi.example',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8724744,
+    name: 'Ishaan Mehta',
+    email: 'ishaan_mehta_24253@rao.example',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8724256,
+    name: 'Dhruv Sharma',
+    email: 'dhruv_sharma_49200@mehta.example',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8724255,
+    name: 'Shanti Rao',
+    email: 'shanti_rao_43694@das.example',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8724254,
+    name: 'Reyansh Kulkarni',
+    email: 'reyansh_kulkarni_20216@pillai.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8724253,
+    name: 'Ishita Rao',
+    email: 'ishita_rao_35405@mehta.example',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8724252,
+    name: 'Anjali Bose',
+    email: 'anjali_bose_15066@kapoor.example',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8724251,
+    name: 'Dhruv Reddy',
+    email: 'dhruv_reddy_80561@reddy.example',
+    gender: 'male',
+    status: 'inactive'
+  }
+]
+200
