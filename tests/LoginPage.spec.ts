@@ -9,7 +9,7 @@ import {test,expect} from "../src/fixtures/pageFixtures.js"
 import { CSVUtils } from '../src/utils/csvUtils.js';
 import { ExcelUtils } from '../src/utils/excelUtils.js';
 import {JSONUtils} from '../src/utils/jsonUtils.js'
- 
+import {ScreenshotUtils} from '../src/utils/screenshots.js'
 
 // let loginPage:LoginPage; no need
 // let homePage:HomePage;
@@ -52,6 +52,8 @@ test("Login Test @sanity",async ({loginPage,homePage,page})=>{
   //Assertion
   let flag:boolean=await homePage.isLogoutLinkAvalible();
   expect(flag).toBeTruthy()
+
+  await ScreenshotUtils.captureScreenshot(page,'loginTest')
 })
 
 // ****************Read Data From CSV for negative testing ******************
